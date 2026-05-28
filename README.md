@@ -128,11 +128,18 @@ Product naming follows a consistent pattern:
 
 ### Tokens
 
+Sentrix Chain ships **single-token**. SRX is the only protocol-issued
+asset.
+
 | Symbol | Role |
 |--------|------|
-| **SRX** | Consensus & staking (native) |
-| **SNTX** | Gas token (with burn mechanics) |
-| **SRTX** | CDP-backed stablecoin (SRC-20) |
+| **SRX** | Native coin — gas fees, staking, validator rewards, network economy |
+
+> An earlier draft considered a 3-token model (SRX + SNTX as utility +
+> SRTX as stablecoin). That model was dropped before Voyager activation
+> and is documented as historical only in
+> [`sentrix-labs/sentrix/WHITEPAPER.md`](https://github.com/sentrix-labs/sentrix/blob/main/WHITEPAPER.md).
+> SNTX and SRTX are **not live tokens**.
 
 ---
 
