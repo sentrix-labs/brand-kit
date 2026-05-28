@@ -339,17 +339,24 @@ When submitting Sentrix Chain tokens to exchanges and aggregators, use:
 | Documentation | https://docs.sentrixchain.com |
 | GitHub | https://github.com/sentrix-labs |
 
-### Token Differentiation
+### Token Branding
 
-Sentrix Chain has **three distinct tokens**. For exchange listings, each should have its own icon to avoid user confusion:
+Sentrix Chain ships **single-token**. SRX is the only protocol-issued
+asset — used for gas fees, staking, validator rewards, and the native
+network economy. The primary Sentrix Chain logo represents SRX directly;
+no separate token-specific logo variants are needed.
 
-| Token | Role | Icon status |
-|-------|------|-------------|
-| **SRX** | Consensus / staking (native) | ✅ Uses the primary Sentrix Chain logo |
-| **SNTX** | Gas token (with burn mechanics) | ⚠️ Separate variant needed (TODO) |
-| **SRTX** | CDP-backed stablecoin (SRC-20) | ⚠️ Separate variant needed (TODO) |
+| Token | Role | Icon |
+|-------|------|------|
+| **SRX** | Native coin (gas, staking, rewards, economy) | Primary Sentrix Chain logo |
 
-**TODO:** Design SNTX and SRTX token-specific variants before submitting to exchanges. Using the same logo for all three tokens will cause confusion for both users and exchange reviewers.
+> An earlier draft considered a 3-token model (SRX + SNTX as utility +
+> SRTX as stablecoin), which is why some historical commits and pre-Voyager
+> notes still mention SNTX / SRTX. That model was dropped before Voyager
+> activation; SNTX and SRTX are **not live tokens** and have no current
+> branding needs. Historical context lives in
+> [`sentrix-labs/sentrix/WHITEPAPER.md`](https://github.com/sentrix-labs/sentrix/blob/main/WHITEPAPER.md)
+> and [`sentrix-labs/docs/docs/tokenomics/TOKEN_STANDARDS.md`](https://github.com/sentrix-labs/docs/blob/main/docs/tokenomics/TOKEN_STANDARDS.md).
 
 ---
 
